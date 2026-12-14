@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KR Travels | Tour packages, tickets and cabs</title>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1d2145;--mut:#5b6084;--bg:#eceafc;--card:rgba(255,255,255,.62);--line:rgba(255,255,255,.9);--vio:#6a5cf0;--grad:linear-gradient(100deg,#ff9a76,#d36bd8 45%,#5b7cfa)}
+.dark{--ink:#eef0ff;--mut:#b4b8dc;--bg:#141632;--card:rgba(255,255,255,.07);--line:rgba(255,255,255,.14);--vio:#a99fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:15px/1.65 Onest,system-ui,sans-serif;color:var(--ink);background:radial-gradient(900px 600px at 90% 0,rgba(91,124,250,.45),transparent),radial-gradient(700px 700px at 0 70%,rgba(211,107,216,.2),transparent),var(--bg)}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:auto;padding:0 20px}
+header,.row{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+header{justify-content:space-between;padding-top:18px;padding-bottom:18px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:19px}
+nav{display:flex;gap:28px}
+.btn{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:30px;padding:10px 20px;font:500 14px Onest,sans-serif;cursor:pointer;display:inline-block}
+.btn.main{background:var(--grad);color:#fff;border:0}
+.hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:20px;padding-top:20px}
+h1{font-size:clamp(32px,4.6vw,52px);line-height:1.15;margin:14px 0}
+h2{font-size:23px;margin:0 0 8px}
+h3{font-size:16px;margin-bottom:8px}
+p,small{color:var(--mut)}
+.tag{display:inline-block;background:var(--card);border-radius:20px;padding:3px 12px;font-size:13px}
+.hero svg,.banner{width:100%;display:block}
+.cols{display:grid;grid-template-columns:200px 1fr 270px;gap:22px;margin-top:30px;align-items:start}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;backdrop-filter:blur(14px);margin-bottom:18px}
+.stick{position:sticky;top:14px}
+.toc a{display:block;padding:7px 10px;border-radius:9px}
+.toc a.on{background:rgba(106,92,240,.18)}
+section{margin-bottom:36px;scroll-margin-top:16px}
+.banner{border-radius:16px;margin-top:14px;aspect-ratio:3/1}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:10px;margin-top:14px}
+.grid .box{margin:0;padding:14px;font-size:13px}
+.ico{font-size:40px}
+.thumb{width:58px;height:58px;border-radius:12px;background:var(--grad);display:grid;place-items:center;font-size:26px;flex:none}
+.pk{display:flex;gap:12px;align-items:center;margin-bottom:12px}
+input,select,textarea{width:100%;padding:11px 13px;border-radius:11px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;margin-bottom:10px}
+option{color:#1d2145}
+details{padding:10px 0;border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:500}
+footer{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:24px;padding-top:30px;padding-bottom:90px}
+footer a{display:block;color:var(--mut)}
+.wa{position:fixed;right:18px;bottom:18px;background:#128c4a;color:#fff;border-radius:30px;padding:13px 20px;font-weight:700;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+:focus-visible{outline:3px solid var(--vio);outline-offset:2px}
+[hidden]{display:none!important}
+@media(max-width:920px){nav{display:none}.hero,.cols{grid-template-columns:1fr}.stick{position:static}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <a class="logo" href="#">
+    <svg width="42" height="42" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#ff9a76"/><stop offset=".5" stop-color="#d36bd8"/><stop offset="1" stop-color="#5b7cfa"/></linearGradient></defs><rect width="48" height="48" rx="14" fill="url(#g)"/><text x="24" y="33" text-anchor="middle" font-size="21" font-weight="700" fill="#fff" font-family="sans-serif">KR</text><path d="M7 15Q24 2 40 11" stroke="#fff" stroke-width="2" fill="none"/><circle cx="41" cy="12" r="3" fill="#fff"/></svg>
+    KR Travels
+  </a>
+  <nav><a href="#services">Services</a><a href="#packages">Packages</a><a href="#booking">Booking</a><a href="#faq">FAQ</a></nav>
+  <div class="row"><button class="btn" id="mode">Dark mode</button><a class="btn main" href="#booking">Plan my trip</a></div>
+</header>
+
+<div class="wrap hero">
+  <div>
+    <span class="tag">Holidays, tickets and cabs</span>
+    <h1>Your next journey starts with KR Travels</h1>
+    <p>Tell us where you want to go. We help you plan the route, stay and transport, and you confirm everything directly with us on WhatsApp.</p>
+    <div class="row" style="margin-top:18px"><a class="btn main" href="https://wa.me/917527987693">Chat on WhatsApp</a><a class="btn" href="tel:+917527987693">Call 75279 87693</a></div>
+  </div>
+  <svg viewBox="0 0 500 360" role="img" aria-label="Glass globe with an aeroplane">
+    <defs><radialGradient id="o" cx=".35" cy=".3"><stop stop-color="#fff"/><stop offset=".45" stop-color="#b9a8ff"/><stop offset="1" stop-color="#5b7cfa"/></radialGradient></defs>
+    <circle cx="260" cy="180" r="125" fill="url(#o)"/>
+    <g fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="2"><ellipse cx="260" cy="180" rx="55" ry="125"/><ellipse cx="260" cy="180" rx="125" ry="45"/><ellipse cx="260" cy="180" rx="210" ry="75" transform="rotate(-18 260 180)" stroke-dasharray="6 9"/></g>
+    <text x="425" y="105" font-size="70">✈️</text><text x="40" y="300" font-size="72">🧳</text>
+    <path d="M70 90l45-25 40 32-50 35z" fill="url(#g)" opacity=".7"/><path d="M400 250l40 70h-85z" fill="url(#o)" opacity=".85"/>
+  </svg>
+</div>
+
+<main class="wrap cols">
+  <aside class="stick">
+    <div class="box toc"><h3>On this page</h3><a href="#services">Services</a><a href="#packages">Packages</a><a href="#booking">Booking</a><a href="#faq">FAQ</a></div>
+  </aside>
+
+  <div>
+    <section id="services">
+      <h2>What we arrange</h2>
+      <div class="grid">
+        <div class="box"><div class="ico">🏔️</div><h3>Tour packages</h3>Family, group and honeymoon trips.</div>
+        <div class="box"><div class="ico">🎫</div><h3>Tickets</h3>Flight, train and bus booking help.</div>
+        <div class="box"><div class="ico">🚖</div><h3>Cabs</h3>Outstation, airport and local rides.</div>
+        <div class="box"><div class="ico">🏨</div><h3>Hotels</h3>Stays that match your budget.</div>
+      </div>
+      <svg class="banner" viewBox="0 0 600 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="600" height="200" fill="url(#g)" opacity=".55"/><circle cx="430" cy="70" r="36" fill="#fff" opacity=".85"/><path d="M0 200L130 60l90 90 80-105 150 155z" fill="#6a5cf0" opacity=".65"/><path d="M180 200l190-100 100 70 60-40 70 70z" fill="#2f347a" opacity=".7"/></svg>
+    </section>
+
+    <section id="packages">
+      <h2>Popular packages</h2>
+      <div class="row" style="gap:8px" id="filters"><button class="btn main" data-f="all">All</button><button class="btn" data-f="hill">Hills</button><button class="btn" data-f="beach">Coastal</button><button class="btn" data-f="south">South India</button><button class="btn" data-f="holy">Pilgrimage</button></div>
+      <div class="grid" id="list"></div>
+    </section>
+
+    <section id="booking" class="box">
+      <h2>Send your trip details</h2>
+      <p style="margin-bottom:12px">Your message opens ready to send. Nothing is booked until we confirm it.</p>
+      <form id="form">
+        <input id="name" placeholder="Your name" aria-label="Your name" required>
+        <input id="dest" placeholder="Destination" aria-label="Destination" required>
+        <input id="date" type="date" aria-label="Travel date" required>
+        <input id="people" type="number" min="1" value="2" aria-label="Number of travellers" required>
+        <textarea id="note" rows="3" placeholder="Budget or special requests" aria-label="Budget or special requests"></textarea>
+        <div class="row" style="gap:8px"><button class="btn main" value="wa">Send on WhatsApp</button><button class="btn" value="mail">Send by email</button></div>
+      </form>
+    </section>
+
+    <section id="faq">
+      <h2>Common questions</h2>
+      <details><summary>How do I get a price?</summary><p>Send your destination, date and number of travellers. We reply with a quote.</p></details>
+      <details><summary>Can the package be changed?</summary><p>Yes. Tell us your days, hotel type and places, and we plan around them.</p></details>
+      <details><summary>How do I confirm a booking?</summary><p>Confirm with us on WhatsApp or email after you receive the quote and terms.</p></details>
+    </section>
+  </div>
+
+  <aside>
+    <div class="box" style="text-align:center">
+      <div class="thumb" style="margin:0 auto 10px">🧭</div><h3>Talk to KR Travels</h3>
+      <p><a href="tel:+917527987693">+91 75279 87693</a><br><a href="mailto:k.r.travels@outlook.com">k.r.travels@outlook.com</a></p>
+    </div>
+    <div class="box"><h3>Trip ideas</h3>
+      <div class="pk"><div class="thumb">❄️</div><div><b>Winter snow trip</b><br><small>Manali</small></div></div>
+      <div class="pk"><div class="thumb">🏰</div><div><b>Royal heritage tour</b><br><small>Jaipur and Udaipur</small></div></div>
+      <div class="pk"><div class="thumb">🌴</div><div><b>Backwater break</b><br><small>Kerala</small></div></div>
+      <div class="pk"><div class="thumb">🛕</div><div><b>Temple trail</b><br><small>Tamil Nadu</small></div></div>
+      <div class="pk"><div class="thumb">🏯</div><div><b>Heritage and hills</b><br><small>Karnataka: Hampi, Mysuru, Coorg</small></div></div>
+      <div class="pk"><div class="thumb">⛰️</div><div><b>Hills and temples</b><br><small>Andhra Pradesh: Araku, Tirupati</small></div></div>
+      <div class="pk"><div class="thumb">🕌</div><div><b>City of pearls</b><br><small>Telangana: Hyderabad</small></div></div>
+      <div class="pk"><div class="thumb">🌊</div><div><b>Beach hopping</b><br><small>Gokarna and Goa</small></div></div>
+      <div class="pk"><div class="thumb">⛵</div><div><b>Coastal weekend</b><br><small>Puducherry and Mahabalipuram</small></div></div>
+      <div class="pk"><div class="thumb">🐚</div><div><b>Southern shores</b><br><small>Kovalam, Varkala and Kanyakumari</small></div></div>
+      <div class="pk"><div class="thumb">🐅</div><div><b>Hills, delta and sea</b><br><small>West Bengal: Darjeeling, Sundarbans, Digha</small></div></div>
+      <div class="pk"><div class="thumb">🌅</div><div><b>Temples and beaches</b><br><small>Odisha: Puri, Konark, Chilika</small></div></div>
+    </div>
+  </aside>
+</main>
+
+<footer class="wrap">
+  <div><b>KR Travels</b><p>Tour packages, tickets, cabs and hotels.</p></div>
+  <div><b>Explore</b><a href="#services">Services</a><a href="#packages">Packages</a><a href="#faq">FAQ</a></div>
+  <div><b>Contact</b><a href="https://wa.me/917527987693">WhatsApp</a><a href="mailto:k.r.travels@outlook.com">Email</a><p>© <span id="yr"></span> KR Travels</p></div>
+</footer>
+<a class="wa" href="https://wa.me/917527987693?text=Hello%20KR%20Travels">💬 WhatsApp</a>
+
+<script>
+const $=id=>document.getElementById(id);
+const packs=[["Manali","hill","🏔️"],["Shimla","hill","🌲"],["Kashmir","hill","🛶"],["Goa","beach","🏖️"],["Andaman","beach","🐚"],["Gokarna","beach south","🌊"],["Kovalam","beach south","🥥"],["Puducherry","beach south","⛵"],["Visakhapatnam","beach south","🐬"],["West Bengal","beach","🐅"],["Odisha","beach","🛕"],["Kerala","south","🌴"],["Tamil Nadu","south","🛕"],["Karnataka","south","🏯"],["Andhra Pradesh","south","⛰️"],["Telangana","south","🕌"],["Vaishno Devi","holy","🛕"],["Amritsar","holy","🙏"],["Char Dham","holy","🔔"]];
+$("list").innerHTML=packs.map(([n,c,i])=>`<div class="box" data-c="${c}"><div class="ico">${i}</div><h3>${n}</h3><small>Price on request</small><br><button class="btn pick" data-n="${n}">Enquire</button></div>`).join("");
+$("filters").onclick=e=>{const f=e.target.dataset.f;if(!f)return;
+  [...$("filters").children].forEach(b=>b.classList.toggle("main",b===e.target));
+  [...$("list").children].forEach(c=>c.hidden=f!=="all"&&!c.dataset.c.split(" ").includes(f))};
+$("list").onclick=e=>{const n=e.target.dataset.n;if(!n)return;$("dest").value=n;$("booking").scrollIntoView();$("name").focus({preventScroll:true})};
+$("date").min=new Date().toLocaleDateString("en-CA");
+$("form").onsubmit=e=>{e.preventDefault();
+  const t=`Hello KR Travels,\nName: ${$("name").value}\nDestination: ${$("dest").value}\nDate: ${$("date").value}\nTravellers: ${$("people").value}\nNotes: ${$("note").value}`;
+  if(e.submitter&&e.submitter.value==="mail")location.href=`mailto:k.r.travels@outlook.com?subject=Trip enquiry&body=${encodeURIComponent(t)}`;
+  else window.open("https://wa.me/917527987693?text="+encodeURIComponent(t),"_blank")};
+$("mode").onclick=e=>e.target.textContent=document.documentElement.classList.toggle("dark")?"Light mode":"Dark mode";
+$("yr").textContent=new Date().getFullYear();
+const links=[...document.querySelectorAll(".toc a")];
+const io=new IntersectionObserver(es=>es.forEach(x=>x.isIntersecting&&links.forEach(a=>a.classList.toggle("on",a.hash==="#"+x.target.id))),{rootMargin:"-20% 0px -65%"});
+document.querySelectorAll("section").forEach(s=>io.observe(s));
+</script>
+</body>
+</html>
